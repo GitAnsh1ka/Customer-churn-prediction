@@ -156,16 +156,15 @@ The dashboard supports:
 ## How to Run
 
 ```bash
-cd "/Users/paco/Documents/Git Projects/telecom-customer-churn-prediction"
-python3.12 -m venv .venv
+git clone https://github.com/gokul-debugger/telecom-customer-churn-prediction.git
+cd telecom-customer-churn-prediction
+python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
-python -m ipykernel install --user --name telecom_churn --display-name "Telecom Churn (.venv)"
-jupyter notebook
 ```
 
-Select the `Telecom Churn (.venv)` kernel and run notebooks in order.
+Then open the notebooks in Jupyter and run them in order (01 through 05), or launch the Streamlit dashboard directly with `streamlit run app/app.py`.
 
 ## Technologies Used
 

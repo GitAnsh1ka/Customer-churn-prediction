@@ -153,6 +153,13 @@ The dashboard supports:
 - batch CSV scoring
 - downloadable scored-customer results
 
+<img width="1512" height="982" alt="Screenshot 2026-07-19 at 6 04 15 PM" src="https://github.com/user-attachments/assets/16fd7447-9ced-4dca-9bfc-404fe4d57081" />
+
+<img width="1512" height="982" alt="Screenshot 2026-07-19 at 6 04 32 PM" src="https://github.com/user-attachments/assets/a1a2f652-9e8e-48a2-82dd-180d03ff6d95" />
+
+<img width="1512" height="982" alt="Screenshot 2026-07-19 at 6 04 56 PM" src="https://github.com/user-attachments/assets/dbb5ae3f-c9c0-4450-8696-a4f969bf0153" />
+
+
 ## How to Run
 
 ```bash

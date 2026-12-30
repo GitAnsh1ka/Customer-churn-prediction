@@ -204,5 +204,7 @@ Then open the notebooks in Jupyter and run them in order (01 through 05), or lau
 
 ## Author
 
-Gokul  
-GitHub: [gokul-debugger](https://github.com/gokul-debugger)
+-Anshika Chouhan
+-Khushboo Khan
+-Kiran Jharbare 
+-Radha Patel

@@ -54,8 +54,52 @@ st.title("Telecom Customer Retention Dashboard")
 st.caption("Churn risk scoring, retention targeting, and customer portfolio analysis")
 
 model, deployment_config = load_artifacts()
+
 if model is None:
-    st.warning("Saved model artifacts were not found. Run notebooks 01-05 first.")
+    st.warning("Demo mode: trained model artifacts are not available.")
+
+    st.subheader("Project Overview")
+
+    col1, col2, col3 = st.columns(3)
+
+    col1.metric("Project", "Telecom Churn")
+    col2.metric("ML Task", "Classification")
+    col3.metric("Application", "Customer Retention")
+
+    st.markdown("""
+    ### About this project
+
+    This machine learning project predicts customer churn
+    in the telecommunications sector.
+
+    **Project objectives:**
+    - Identify customers at risk of leaving.
+    - Analyze customer behavior and service usage.
+    - Compare machine learning classification models.
+    - Support targeted customer retention strategies.
+
+    ### Technologies used
+
+    - Python
+    - Pandas and NumPy
+    - Scikit-learn
+    - Streamlit
+    - Matplotlib and Seaborn
+
+    ### Project workflow
+
+    1. Data understanding and exploratory analysis
+    2. Data preprocessing and feature engineering
+    3. Machine learning model comparison
+    4. Threshold tuning and calibration
+    5. Model explainability and customer segmentation
+    """)
+
+    st.info(
+        "Prediction functionality requires the trained model artifacts. "
+        "This deployment is currently displaying project information only."
+    )
+
     st.stop()
 
 threshold = float(deployment_config["threshold"])
